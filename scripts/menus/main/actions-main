@@ -1,0 +1,10 @@
+   Apps : .config/wofi/scripts/menus/main/main-items/applauncher.sh
+    Color-Picker : .config/wofi/scripts/menus/main/main-items/colorpicker.sh
+     Screenshot   :.config/wofi/scripts/menus/main/main-items/screenshot.sh
+     Install  : .config/wofi/scripts/menus/main/main-items/install.sh
+     Emojis: .config/wofi/scripts/menus/main/main-items/emoji.sh
+     Bluetooth  : .config/wofi/scripts/menus/main/main-items/bluetooth.sh
+    Style : .config/wofi/scripts/menus/submenu-1/run-submenu1.sh
+     Settings: .config/wofi/scripts/menus/submenu-2/run-submenu2.sh
+     System : .config/wofi/scripts/menus/submenu-3/run-submenu3.sh
+     Update   :  .config/wofi/scripts/menus/main/main-items/update.sh

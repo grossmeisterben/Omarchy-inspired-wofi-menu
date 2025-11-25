@@ -1,0 +1,2 @@
+#change colopicker
+hyprpicker -a

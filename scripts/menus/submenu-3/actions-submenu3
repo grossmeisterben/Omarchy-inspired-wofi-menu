@@ -1,0 +1,6 @@
+    TaskManager  : .config/wofi/scripts/menus/submenu-3/submenu3-items/taskmanager.sh
+    Reload Taskbar: /home/ben/.config/wofi/scripts/menus/submenu-3/submenu3-items/reloadtaskbar.sh
+    Lock :.config/wofi/scripts/menus/submenu-3/submenu3-items/lock.sh
+    Logout  :.config/wofi/scripts/menus/submenu-3/submenu3-items/logout.sh
+    Reboot   :  .config/wofi/scripts/menus/submenu-3/submenu3-items/reboot.sh
+    Shutdown :  .config/wofi/scripts/menus/submenu-3/submenu3-items/shutdown.sh

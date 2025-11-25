@@ -1,0 +1,2 @@
+#change lock programm
+hyprlock

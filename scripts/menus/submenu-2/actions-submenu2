@@ -1,0 +1,7 @@
+    Monitor : .config/wofi/scripts/menus/submenu-2/submenu2-items/monitorconfig.sh
+    Keybinds  : .config/wofi/scripts/menus/submenu-2/submenu2-items/keybindsconfig.sh
+    Autostart   :  .config/wofi/scripts/menus/submenu-2/submenu2-items/autostartconfig.sh
+    Hyprland : .config/wofi/scripts/menus/submenu-2/subsubmenu1/run-subsubmenu.sh 
+    Wofi : .config/wofi/scripts/menus/submenu-2/submenu2-items/applauncherconfig.sh
+   Taskbar : .config/wofi/scripts/menus/submenu-2/submenu2-items/taskbarconfig.sh
+    Quickshell : .config/wofi/scripts/menus/submenu-2/submenu2-items/quickshellconfig.sh

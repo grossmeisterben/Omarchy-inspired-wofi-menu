@@ -1,0 +1,4 @@
+    Taskbar : .config/wofi/scripts/menus/submenu-1/submenu1-items/taskbarconfig.sh
+    Wofi  : .config/wofi/scripts/menus/submenu-1/submenu1-items/applauncherconfig.sh
+    Terminal   :  .config/wofi/scripts/menus/submenu-1/submenu1-items/terminalconfig.sh
+    Background : .config/wofi/scripts/menus/submenu-1/subsubmenu-2/run-subsubmenu2.sh

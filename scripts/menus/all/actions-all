@@ -1,0 +1,36 @@
+   Apps : .config/wofi/scripts/menus/main/main-items/applauncher.sh
+    Color-Picker : .config/wofi/scripts/menus/main/main-items/colorpicker.sh
+     Screenshot   :.config/wofi/scripts/menus/main/main-items/screenshot.sh
+     Install  : .config/wofi/scripts/menus/main/main-items/install.sh
+     Emojis: .config/wofi/scripts/menus/main/main-items/emoji.sh
+     Bluetooth  : .config/wofi/scripts/menus/main/main-items/bluetooth.sh
+    Style : .config/wofi/scripts/menus/submenu-1/run-submenu1.sh
+     Settings: .config/wofi/scripts/menus/submenu-2/run-submenu2.sh
+     System : .config/wofi/scripts/menus/submenu-3/run-submenu3.sh
+     Update   :  .config/wofi/scripts/menus/main/main-items/update.sh
+    Taskbar-style : .config/wofi/scripts/menus/submenu-1/submenu1-items/taskbarconfig.sh
+    Wofi-style  : .config/wofi/scripts/menus/submenu-1/submenu1-items/applauncherconfig.sh
+    Terminal   :  .config/wofi/scripts/menus/submenu-1/submenu1-items/terminalconfig.sh
+    Monitor : .config/wofi/scripts/menus/submenu-2/submenu2-items/monitorconfig.sh
+    Keybinds  : .config/wofi/scripts/menus/submenu-2/submenu2-items/keybindsconfig.sh
+    Autostart   :  .config/wofi/scripts/menus/submenu-2/submenu2-items/autostartconfig.sh
+    Hyprland : .config/wofi/scripts/menus/submenu-2/subsubmenu1/run-subsubmenu.sh 
+    Wofi-config : .config/wofi/scripts/menus/submenu-2/submenu2-items/applauncherconfig.sh
+    Taskbar-config : .config/wofi/scripts/menus/submenu-2/submenu2-items/taskbarconfig.sh
+    Quickshell : .config/wofi/scripts/menus/submenu-2/submenu2-items/quickshellconfig.sh
+    Windowrules : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/winowrules.sh
+󰫧    Variables  :.config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/variables.sh
+󰍽    Input   :  .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/input.sh
+    Cursor : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/cursor.sh
+    Default : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/defaults.sh
+    Decoration : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/deko.sh
+󱠓    Color : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/color.sh
+󰤺    Animations : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/animations.sh
+󰌾    Lock : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/lock.sh
+    Main : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/main.sh
+   TaskManager  : .config/wofi/scripts/menus/submenu-3/submenu3-items/taskmanager.sh
+    Reload Taskbar: /home/ben/.config/wofi/scripts/menus/submenu-3/submenu3-items/reloadtaskbar.sh
+    Lock :.config/wofi/scripts/menus/submenu-3/submenu3-items/lock.sh
+    Logout  :.config/wofi/scripts/menus/submenu-3/submenu3-items/logout.sh
+    Reboot   :  .config/wofi/scripts/menus/submenu-3/submenu3-items/reboot.sh
+    Shutdown :  .config/wofi/scripts/menus/submenu-3/submenu3-items/shutdown.sh

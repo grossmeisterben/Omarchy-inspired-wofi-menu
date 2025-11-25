@@ -1,0 +1,10 @@
+    Windowrules : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/winowrules.sh
+󰫧    Variables  :.config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/variables.sh
+󰍽    Input   :  .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/input.sh
+    Cursor : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/cursor.sh
+    Default : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/defaults.sh
+    Decoration : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/deko.sh
+󱠓    Color : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/color.sh
+󰤺    Animations : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/animations.sh
+󰌾    Lock : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/lock.sh
+    Main : .config/wofi/scripts/menus/submenu-2/subsubmenu1/subsubmenu1-items/main.sh
