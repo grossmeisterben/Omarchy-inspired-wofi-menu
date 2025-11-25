@@ -1,0 +1,13 @@
+allow_images=true
+hide_scroll=true
+no_actions=true
+term=alacritty
+mode=dmenu
+--show
+height=40%
+width=20%
+normal_windows=true
+enable-transparency = true
+yoffset=250
+xoffset= 826
+

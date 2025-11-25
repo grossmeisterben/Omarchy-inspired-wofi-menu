@@ -1,0 +1,38 @@
+* {
+    font-family: "CaskaydiaMono Nerd Font Regular", "Font Awesome 6 Free", CaskaydiaMono Nerd Font Regular;
+}
+window {
+    background-color: transparent;	 /* Transparent */
+}
+#input {
+    margin: 5px;
+    border-radius: 10px;
+    border: #ffffff;
+    background-color: transparent;		 /* darkestblue */
+    color: #ffffff;			 /* white */
+}
+#outer-box {
+    margin: 0px;
+    padding: 13px;
+    background-color: #1a1a1a;		 /* darkblue */
+    border-radius: 18px;
+    background-color: rgba (22, 22, 22, 0.7);
+    border: 1px solid rgba (255, 255, 255, 0.3);
+}
+#scroll {
+    margin: 5px;
+}
+#text {
+    padding: 4px;
+    color: #c0bac3;			 /* lightblue */
+}
+
+#entry:selected {
+    background-color: rgba (22, 22, 22, 0.3);		 /* lightblue#7ba1f6 */
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+}
+#text:selected {
+    background: transparent;		 /* Transparent */
+    
+}
